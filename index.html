@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="utf-8">
+       <meta name="viewport" content="width=device-width, initial-scale-1.0">
+       <link href="styles.css" rel="stylesheet">
+       <title>Position</title>
+    </head>
+    <body>
+        <header class="header">
+            <div class="wrapper">
+            <h1>CSS Positioning: Drop Down Menu</h1>
+            <p><code>position:relative</code> and <code>position:absolute</code></p>
+            </div>
+
+            <nav class="links">
+                <ul class="wrapper-links">
+                    <li>
+                        <a href="" class="main-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="" class="main-link">About</a>
+                    </li>
+                    <li>
+                        <a href="" class="main-link">Contact</a>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="" class="main-link">Products</a>
+                    
+                         <ul class="drop-down">
+                            <li>
+                                <a href="">Widgets</a>
+                            </li>
+                            <li>
+                                <a href="">Gadgets</a>
+                            </li>
+                            <li>
+                                <a href="">Gizmos</a>
+                            </li>
+                         </ul>
+                        
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main class="main">
+            <p>The parent list item needs <code>position:relative</code> so that the child submenu can be positioned with <code>position:absolute</code> relative to it — not relative to the entire page.</p>
+            <p>The submenu (a nested <code>ul</code> inside one of the <code>li</code> elements) is hidden by default with <code>display:none</code>. When the user hovers over the parent list item, the submenu is shown with <code>display: block</code>.</p>
+        </main>
+    </body>
+</html>

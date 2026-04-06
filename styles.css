@@ -1,0 +1,43 @@
+body {
+    background-color: aquamarine;
+}
+
+.header {
+    background-color: beige;
+}    
+ 
+.wrapper {
+   max-width: 600px;
+    margin: 0 auto;
+}
+
+.links {
+    background-color: azure;
+}
+
+.wrapper-links {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+    padding: 0;
+}
+
+.main-link {
+    background-color: blue;
+    padding: 10px;
+    display: block;
+}
+
+.drop-down {
+    background-color: lightblue;
+    position: absolute;
+    display: none;
+}
+
+.has-dropdown:hover .drop-down {
+    display: block;
+}
+
+.main {
+    background-color: beige;
+}
